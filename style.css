@@ -1,0 +1,175 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Spectral+SC:wght@300;700&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Spectral SC', serif;
+    background-color: #0a0a0a;
+    color: #ddd;
+    line-height: 1.6;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    background: #000;
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Cinzel Decorative', cursive;
+    font-size: 1.5rem;
+    color: crimson;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav ul li a {
+    color: #ddd;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav ul li a:hover {
+    color: crimson;
+}
+
+.btn {
+    background: crimson;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 3px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #ff3333;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: flex-start; /* alinea el texto a la izquierda */
+    align-items: center;
+    padding: 4rem 3rem;
+    
+    /* Imagen de fondo */
+    background: 
+        linear-gradient(to right, rgba(10, 10, 10, 0.7), rgba(26, 0, 0, 0.7)), 
+        url("https://i.pinimg.com/1200x/3e/21/51/3e2151ce1e10e3b05b45b6460c144076.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white; /* para que el texto resalte */
+    min-height: 100vh; /* para que cubra toda la altura de la pantalla */
+}
+
+.hero-text {
+    max-width: 50%;
+    z-index: 2; /* asegura que el texto quede por encima del fondo */
+}
+
+.hero-text h1 {
+    font-family: 'Cinzel Decorative', cursive;
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text span {
+    color: crimson;
+}
+
+.hero-text p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+
+/* Sections */
+section {
+    padding: 4rem 3rem;
+}
+.content {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.content.reverse {
+    flex-direction: row-reverse;
+}
+.content .text h2 {
+    font-family: 'Cinzel Decorative', cursive;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+.content .text span {
+    color: crimson;
+}
+.content .image img {
+    border-radius: 5px;
+    box-shadow: 0 0 15px black;
+}
+
+/* Dark Sections */
+.dark-section {
+    background: #111;
+    text-align: center;
+}
+.dark-section h2 {
+    font-family: 'Cinzel Decorative', cursive;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+.dark-section span {
+    color: crimson;
+}
+
+/* Footer */
+footer {
+    background: #000;
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+    border-top: 1px solid #222;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-text, .hero-img {
+        max-width: 100%;
+    }
+    .content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+
+
+
+
+
+
